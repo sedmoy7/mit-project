@@ -2,9 +2,17 @@
 
 int fib(int n)
 {
-    if (n==1)
-	return 0;
-    if (n==2)
-	return 1;
-    return fib(n-1)+fib(n-2);
+    int first = 0;
+    int second = 1;
+    int next;
+    std::cout<<first<<std::endl;
+    if(n==1) return;
+    std::cout<<second<<std::endl;
+    for (int i=3; i<=n; i++)
+    {
+	next=first+second;
+	std::cout<<next<<std::endl;
+	first = second;
+	second = next;
+    }
 }
